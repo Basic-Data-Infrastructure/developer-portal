@@ -5,6 +5,11 @@ order: 1
 class: glossary
 ---
 
+## Association Administrator
+
+Functionary responsible for operating the services of a BDI Association, reporting to its Members.
+
+
 ## Association Register
 
 Register of onboarded Members, and Preferred Business Partners of a particular BDI Association instance.
@@ -18,11 +23,6 @@ Holds authorization policies for one or more data owners on access to data.  Als
 ## BDI Association
 
 Legal entity that serves as an operational anchor for both federated trust/authentication and local onboarding. A BDI Association is the 'root association' for its members.
-
-
-## BDI Association Administrator
-
-Functionary responsible for operating the services of a BDI Association.
 
 
 ## BDI Association Register
@@ -47,7 +47,12 @@ Security mechanism used to authenticate a client. Implemented as aJWT (JSON Web 
 
 ## Data Consumer
 
-Requests access to data and/or Representation Register and/or Professional Qualification.
+Requests access to data and/or Representation Register and/or Professional Qualification Register of the Data Owner.  Requests subscription to the Event Pub/Sub Service of the Data Owner, receives and evaluates events.
+
+
+## Data Service Provider
+
+A Data Service Provider that acts under supervision and on behalf of the Data Owner.
 
 
 ## Data Licenses
@@ -66,23 +71,24 @@ Has control over data and access to data.
 - Controls roles assumed by entity.
 
 
-## Data Service Provider
-
-A service provider that acts under the supervision and on behalf of the data owner.
-
-
 ## Delegation Evidence
 
 A mechanism to delegate permissions from one entity to another. Implemented as JWT (JSON Web Token), and contains information about the delegation, including the identity of the delegator, the delegatee, the scope of the delegation, and the validity period. See also: [iSHARE documentation](https://dev.ishare.eu/delegation/delegation-evidence.html).
 
 
 ## Delegation Mask
-A delegation mask (or request) is a request for delegation. It contains mostly the same information as the delegation evidence, but it has not been approved and signed yet. See also: [iSHARE documentation.](https://dev.ishare.eu/delegation/delegation-request.html).
+
+A delegation mask (or request) is a request for delegation. It contains mostly the same information as the delegation evidence, but it has not been approved and signed yet. See also: [iSHARE documentation](https://dev.ishare.eu/delegation/delegation-request.html).
 
 
 ## Edge agreements
 
 Standards on interacting with entities and/or persons that have IT systems that are less mature or not BDI-compliant. Processes, technology, terms and conditions, liabilities.
+
+
+## eIDAS credential (QWAC/QSeal)
+
+The preferred credential type for the digital identity of legal entities in BDI machine-to-machine interactions.  See also Trusted List below.
 
 
 ## EORI number
@@ -128,6 +134,16 @@ Controls discovery and endpoints.   Requests subscription to data owner’s Even
 ## Representation Register
 
 Holds proof of the mandate of natural persons acting as a representative of a specific legal entity. Holds proof of the mandate of organizations acting as a representative of a specific legal entity.
+
+
+## Trust Level
+
+The trust status recorded per registered entity in the Association Register.
+
+
+## Trusted List
+
+Certificate Authorities (Root CAs) trusted to sign certificates of registered parties.
 
 
 ## Visitor
