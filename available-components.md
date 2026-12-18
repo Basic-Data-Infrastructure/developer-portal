@@ -14,8 +14,7 @@ The BDI Stack contains development and demo tooling and includes docker containe
 
 ### [Apache Pulsar Authorization Plugin](https://github.com/Topsector-Logistiek/Apache-Pulsar-Auth-Plugin)
 
-An [Apache Pulsar](https://pulsar.apache.org/) authorization plugin for use with other BDI components.  It implements authentication through an association register and authorization through an authorization register for topic access.
-
+An [Apache Pulsar](https://pulsar.apache.org/) authorization plugin for use with other BDI components. Apache Pulsar is a publish/subscribe messaging system, so this plugin is the component to use an event-driven approach; it implements authentication through an Association Register and authorization through an Authorization Register for topic access (publish, subscribe, and receive notifications)
 
 ## Third party components
 
@@ -29,7 +28,7 @@ Noodle Bar facilitates setting up dataspaces that follow certain principles, ser
 
  - Data Providers: Organizations that either offer a data source with raw data or an app with processed data. In all cases, access conditions are set by the data owner.
  - App Providers: Organizations that act as intermediaries, adding value to raw data. They act as a Data Consumer on behalf of their end users, and as a Data Provider for their end users.
- - Data Consumers: Organizations that use data via Service Providers or directly.
+ - Data Consumers: Organizations that use data via Data Service Providers or directly.
  - Dataspace Initiators: Organizations that set up and manage the dataspace.
 
 ### [iSHARE .NET Client](https://github.com/iSHAREScheme/iSHARE.NET)

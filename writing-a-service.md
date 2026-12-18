@@ -16,7 +16,7 @@ More information can be found in the [Developing Semantics for Supply Chain, Tra
 
 ## BDI Enabling
 
-To extend a service provider API and make it BDI compatible, at minimum you will need to provide the `/connect/token` endpoint to provide access tokens for use in further API calls. The `/connect/token` endpoint will first check whether the client assertion in the request is valid and addressed to the server. You will obtain a token from the Association Registry, and then use it to perform a /party call there to look up information on the client based on the client ID included in the client assertion. If the party information shows that the client is compliant, then you can return a token to the client.
+To extend an HTTP Data Service Provider API and make it BDI compatible, at minimum you will need to provide the `/connect/token` endpoint to provide access tokens for use in further API calls. The `/connect/token` endpoint will first check whether the client assertion in the request is valid and addressed to the server. You will obtain a token from the Association Registry, and then use it to perform a /party call there to look up information on the client based on the client ID included in the client assertion. If the party information shows that the client is compliant, then you can return a token to the client.
 
 Also, you'll have to extend all API calls with a check to see whether they include a valid token in the header and check to see if they include a delegation evidence JWT. That JWT should be valid (right sender and recipient, and signed correctly) and the policies in its payload should allow access to the current API call.
 
@@ -24,7 +24,7 @@ If all that is correct, the API call may proceed.
 
 ## Non-HTTP Services
 
-The BDI generally assumes that a service is implemented as a online HTTP API. If the service uses another online protocol, it may be useful to translate parts of the protocols and/or "bridge" service with HTTP components. For instance, a service can provide an HTTP `/connect/token` endpoint for authentication, returning an access token as usual. The Data Consumer can then use the access token as a credential in some other protocol.
+The BDI generally assumes that a service is implemented as a online HTTP API. If the service uses another online protocol, it may be useful to translate parts of the protocols and/or "bridge" service with HTTP components. For instance, a Data Service Provider can provide an HTTP `/connect/token` endpoint for authentication, returning an access token as usual. The Data Consumer can then use the access token as a credential in some other protocol.
 
-If the Service does not implement online API at all, the basic service looks a lot like a Data Consumer from the point of view of the BDI architecture; for an example, see the [DIL - Demo Vertrouwde Goederenafgifte](https://github.com/Basic-Data-Infrastructure/demo-vertrouwde-goederenafgifte/blob/master/doc/architecture/architecture-description.md) architecture. Here, parties authorize (using Authorization Registers) physical access to consignments at a distribution center.
+If the service does not implement an online API at all, the basic service looks a lot like a Data Consumer from the point of view of the BDI architecture; for an example, see the [DIL - Demo Vertrouwde Goederenafgifte](https://github.com/Basic-Data-Infrastructure/demo-vertrouwde-goederenafgifte/blob/master/doc/architecture/architecture-description.md) architecture. Here, parties authorize (using Authorization Registers) physical access to consignments at a distribution center.
 

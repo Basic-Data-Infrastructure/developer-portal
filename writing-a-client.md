@@ -6,7 +6,7 @@ order: 1
 
 What is needed to write a client?
 
-A client will need to make a series of HTTP calls. They might need a certificate and/or a form of credentials.
+A client will need to make a series of HTTP calls. They might need a digital identity credential and/or a certificate.
 
 They will need the following information:
 
@@ -22,4 +22,4 @@ The second call to the association registry will fetch information about the par
 
 After you've received the party information, it's time to talk to the second entity, the authorization registry. You can extract its ID and URL from the party data object. First, you'll request a token, but now with a client assertion with the authorization registry as its audience. With the token, you can now call it again to request the delegation evidence, but you'll also need to pass in the delegation mask, which is a description in JSON format of the permissions you'll need to make the resource request. You'll receive a delegation evidence JWT object in return, which contains a JSON object.
 
-Finally, it's time to address the service provider. First, request a token with the ID of the service provider as its audience, which was included in the party information, then use that token and the delegation evidence in the HTTP header to make the actual resource request. This will allow you to do the actual request that you intended, with the service provider knowing that you were authenticated and authorized for that request, but without them knowing who you are.
+Finally, it's time to address the Data Service Provider. First, request a token with the ID of the Data Service Provider as its audience, which was included in the party information, then use that token and the delegation evidence in the HTTP header to make the actual resource request. This will allow you to do the actual request that you intended, with the Data Service Provider knowing that you were authenticated and authorized for that request, but without them knowing who you are.

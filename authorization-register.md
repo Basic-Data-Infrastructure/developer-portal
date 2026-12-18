@@ -8,7 +8,7 @@ The [Authorization Register](https://bdi.gitbook.io/public/reference-architectur
 
 Within a Data Space, the Authorization Register manages and enforces access control policies. Its core functions revolve around ensuring that data access is granted based on predefined rules and that only authorized participants can access specific data or services.
 
-The Basic Data Infrastructure separates the roles of Service Provider and Authorization Register, but it's possible to implement a service-specific Authorization Register or to integrate the authorization mechanisms in the service (especially when adding BDI functionality to existing services).
+The Basic Data Infrastructure separates the roles of Data Service Provider and Authorization Register, but it's possible to implement a service-specific Authorization Register or to integrate the authorization mechanisms in the service (especially when adding BDI functionality to existing services).
 
 ## Core Functions of the Authorization Register
 
@@ -38,4 +38,4 @@ The main API call of the Authorization Register is [the `/delegation` call](http
 
 The Delegation Evidence is very similar to the Delegation Mask. It also contains an issuer, a target, and a set of policies, and in addition, it contains a time frame in which the Delegation Evidence is valid, and a few other values, such as the license for the target, and a maximum delegation depth.
 
-Since the Delegation Evidence is a JWT, it is signed and can be used as a credential when accessing a resource. It is the responsibility of the resource to check whether the resource request is covered by the Delegation Evidence. This is not part of the specification and can be implemented in an ad-hoc way by each Service Provider.
+Since the Delegation Evidence is a JWT, it is signed and can be used as a credential when accessing a resource. It is the responsibility of the Data Service Provider to check whether the resource request is covered by the Delegation Evidence.
