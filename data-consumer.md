@@ -8,7 +8,7 @@ A Data Consumer wishes to access a service of a certain Data Service Provider. T
 
 ## Minimal Implementation
 
-The minimal implementation is simple for the Data Consumer to implement, but hard for the Data Service Provider. The responsibility to call the Authorization Registry falls on the Data Service Provider, instead of the Data Consumer.
+The minimal implementation is simple for the Data Consumer to implement, but hard for the Data Service Provider. The responsibility to call the Authorization Register falls on the Data Service Provider, instead of the Data Consumer.
 
 ### Gather Required Data
 
@@ -29,7 +29,7 @@ Note that the *audience* for this token must be the *Data Service Provider* ID.
 
 ## Full Implementation
 
-The full implementation is hard for the Data Consumer, but easy for the Data Service Provider. The responsibility to call the Authorization Registry falls on the Data Consumer, instead of the Data Service Provider. Here are the steps necessary for a Data Consumer in order to access a resource at a Data Service Provider, using the full implementation.
+The full implementation is hard for the Data Consumer, but easy for the Data Service Provider. The responsibility to call the Authorization Register falls on the Data Consumer, instead of the Data Service Provider. Here are the steps necessary for a Data Consumer in order to access a resource at a Data Service Provider, using the full implementation.
 
 ### Gather Required Data
 
@@ -38,8 +38,8 @@ Before starting, the Data Consumer will need the following data:
 - Their own ID
 - Credentials at the association *Identity Provider* to obtain *Bearer Tokens*, or a key pair, a certificate for that key pair
 - The ID of the Data Service Provider they wish to access
-- The ID of the Association Registry
-- The URL of the Association Registry
+- The ID of the Association Register
+- The URL of the Association Register
 
 ### Perform Resource Request
 
@@ -61,19 +61,19 @@ Note that the *audience* for this token must be the *Data Service Provider* ID.
 
 ### Request Delegation Evidence from Authorization Register
 
-To get the Delegation Evidence, the client must request it from the Authorization Registry by sending it a Delegation Mask. In return, the client will receive a (signed) Delegation Evidence JWT. The Delegation Mask is a JSON object which specifies which resource they wish to access, and which permissions they need. The Delegation Evidence can be thought of as equal to the Delegation Mask, but signed by the AR (although it does have a few extra fields).
+To get the Delegation Evidence, the client must request it from the Authorization Register by sending it a Delegation Mask. In return, the client will receive a (signed) Delegation Evidence JWT. The Delegation Mask is a JSON object which specifies which resource they wish to access, and which permissions they need. The Delegation Evidence can be thought of as equal to the Delegation Mask, but signed by the AR (although it does have a few extra fields).
 
 ### Add Bearer Token as Request Header
 
 Like all calls within the association, a Bearer Token is required for the delegation evidence call.  Note that the *audience* for this token must be the *Authorization Register* ID.
 
-### Request Authorization Registry Details
+### Request Authorization Register Details
 
-To get the ID and the URL of the Authorization Registry, the Data Consumer should perform a `/parties` call on the Association Registry. To make that call, the Data Consumer will need the ID and URL of the Association Registry, the Data Service Provider ID, and a Bearer Token.
+To get the ID and the URL of the Authorization Register, the Data Consumer should perform a `/parties` call on the Association Register. To make that call, the Data Consumer will need the ID and URL of the Association Register, the Data Service Provider ID, and a Bearer Token.
 
 ### Add Bearer Token as Request Header
 
-To get the Bearer Token, the consumer must perform a token call on the Association Registry, passing a client assertion to them, containing the IDs of the consumer and the Association Registry.
+To get the Bearer Token, the consumer must perform a token call on the Association Register, passing a client assertion to them, containing the IDs of the consumer and the Association Register.
 
 ## Sequence Diagram Without Authorization
 

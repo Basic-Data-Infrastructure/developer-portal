@@ -26,11 +26,11 @@ Keycloak is an open-source identity and access management solution that can serv
 
 The Noodle Bar project falls under the Basic Data Infrastructure (BDI) umbrella, pending its ongoing development.
 
-Noodle Bar facilitates setting up associations that follow certain principles, serving as an initial platform for data providers, apps, and data consumers.
+Noodle Bar facilitates setting up associations that follow certain principles, serving as an initial platform for Data Providers, apps, and Data Consumers.
 
 **Roles**
 
- - Data Providers: Organizations that either offer a data source with raw data or an app with processed data. In all cases, access conditions are set by the data owner.
+ - Data Providers: Organizations that either offer a data source with raw data or an app with processed data. In all cases, access conditions are set by the Data Owner.
  - App Providers: Organizations that act as intermediaries, adding value to raw data. They act as a Data Consumer on behalf of their end users, and as a Data Provider for their end users.
  - Data Consumers: Organizations that use data via Data Service Providers or directly.
  - Dataspace Initiators: Organizations that set up and manage the dataspace.
@@ -45,7 +45,7 @@ This link provides access to a set of tools called Postman collections, which ar
 
 ### [iSHARE Authorization Registry](https://github.com/iSHAREScheme/AuthorizationRegistry)
 
-_The Authorization Register code that is in this repository is not a 'production-ready' Authorization Register, meaning it has a limited set of functionalities. It can be used in proof of concepts or pilots to showcase the iSHARE Authorization protocol, however many functionalities can be improved. Furthermore, it should be noted that only the request and return made to the /delegation endpoint (as described on our Developer Portal) is specified within the iSHARE standards. How an authorization registry registers policies and translates these into delegation evidence is up to the authorization registry. This code only provides one of the options to do so._
+_The Authorization Register code that is in this repository is not a 'production-ready' Authorization Register, meaning it has a limited set of functionalities. It can be used in proof of concepts or pilots to showcase the iSHARE Authorization protocol, however many functionalities can be improved. Furthermore, it should be noted that only the request and return made to the /delegation endpoint (as described on our Developer Portal) is specified within the iSHARE standards. How an Authorization Register registers policies and translates these into delegation evidence is up to the Authorization Register. This code only provides one of the options to do so._
 
 ### [iSHARE Satellite](https://github.com/iSHAREScheme/iSHARESatellite)
 

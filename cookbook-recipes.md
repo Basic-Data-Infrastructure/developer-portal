@@ -176,7 +176,7 @@ async function lookupParty(eori, yourEori) {
     "Authorization": "Bearer " + bearerToken
   };
 
-  // association registry /parties
+  // Association Register /parties
   response = await axios.get(partiesUrlAssoc + '/' + eori, { headers: headersParties, params: {} })
   let partyToken = response.data.party_token;
 
@@ -186,7 +186,7 @@ async function lookupParty(eori, yourEori) {
 }
 
 // Take party object of Data Service Provider, and return object with arEori, tokenArUrl and delegationArUrl for
-// matching authorization register in party object
+// matching Authorization Register in party object
 function extractAuthRegisterFromParty(party) {
   let ar = party["authregistery"][0];
   let arEori = ar.authorizationRegistryID;
@@ -201,12 +201,12 @@ async function fetchDelegationEvidence(delegationArUrl, delegationRequest) {
   const arHeaders = { "Content-Type": "application/json",
                       "Authorization": "Bearer " + bearerToken }
   let body = JSON.stringify({"delegationRequest": delegationRequest})
-  // authorization registry /delegation
+  // Authorization Register /delegation
   response = await axios.post(delegationArUrl, body, { headers: arHeaders });
   return response.data.delegationToken;
 }
 
-// check if party is still adherent according to association register
+// check if party is still adherent according to Association Register
 function checkAdherence(adh) {
   if (adh['status'] !== 'Active') {
     throw new Error("Status is not Active");
@@ -307,7 +307,7 @@ function checkToken(token, tokenList) {
 
 ## Consumer makes call without pre-authorization
 
-As Data Consumer, call the API of a Data Service Provider without being pre-authorized by an Authorization Registry. It is recommended to check the adherence status of the Data Service Provider first with the Association Register. The Data Service Provider may try to obtain authorization at a Authorization Register, or it may try to authorize you in an ad hoc way.
+As Data Consumer, call the API of a Data Service Provider without being pre-authorized by an Authorization Register. It is recommended to check the adherence status of the Data Service Provider first with the Association Register. The Data Service Provider may try to obtain authorization at a Authorization Register, or it may try to authorize you in an ad hoc way.
 
 ```js
 let party = lookupParty(SP_EORI, YOUR_CLIENT_EORI);
@@ -332,7 +332,7 @@ response = await axios.post(spApiUrl, body, headersApi);
 
 ## Consumer makes call with pre-authorization
 
-As Data Consumer, call the API of a Data Service Provider while being pre-authorized by an Authorization Registry, which means having received a Delegation Evidence JWT. You'll need to look up the details of the Authorization Register (id and URL) in the Association Register.
+As Data Consumer, call the API of a Data Service Provider while being pre-authorized by an Authorization Register, which means having received a Delegation Evidence JWT. You'll need to look up the details of the Authorization Register (id and URL) in the Association Register.
 
 ```js
 let party = lookupParty(SP_EORI, YOUR_CLIENT_EORI);
@@ -376,7 +376,7 @@ response = await axios.post(spApiUrl, body, { headers: headersApi });
 
 ## Provider is called without pre-authorization
 
-As Data Service Provider, handle an authenticated call by a Data Consumer which does not include pre-authorization. The Data Service Provider will need to perform authorization manually, or contact an Authorization Registry.
+As Data Service Provider, handle an authenticated call by a Data Consumer which does not include pre-authorization. The Data Service Provider will need to perform authorization manually, or contact an Authorization Register.
 
 ```js
 // After a user has made a http request for the token, extract the client assertion and call this function.
@@ -421,7 +421,7 @@ async function token(clientAssertionJWT) {
     throw new Error("Certificate chain invalid");
   }
 
-  // contact the association register to see if the client is still in good standing
+  // contact the Association Register to see if the client is still in good standing
   let party = lookupParty(clientId, YOUR_SP_EORI);
 
   // check adherence of client
@@ -526,7 +526,7 @@ async function token(clientAssertionJWT) {
     throw new Error("Certificate chain invalid");
   }
 
-  // contact the association register to see if the client is still in good standing
+  // contact the Association Register to see if the client is still in good standing
 
   // first, get a token
   bearerToken = await accessToken(ASSOC_EORI, tokenUrlAssoc, YOUR_SP_EORI);
@@ -608,7 +608,7 @@ async function token(clientAssertionJWT) {
     throw new Error("Certificate chain invalid");
   }
 
-  // contact the association register to see if the client is still in good standing
+  // contact the Association Register to see if the client is still in good standing
 
   // first, get a token
   bearerToken = await accessToken(ASSOC_EORI, tokenUrlAssoc, YOUR_SP_EORI);

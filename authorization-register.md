@@ -24,13 +24,13 @@ The Basic Data Infrastructure separates the roles of Data Service Provider and A
 
 ### Delegation of Rights:
 
-- Delegation Support: Allows data owners to delegate access rights to other participants. This delegation can be temporary or conditional, based on specific criteria.
+- Delegation Support: Allows Data Owners to delegate access rights to other participants. This delegation can be temporary or conditional, based on specific criteria.
 - Chaining of Permissions: Supports the chaining of permissions where rights can be delegated through multiple levels of participants.
 
 ### Interoperability and Standards:
 
 - Standard Protocols: Uses standard protocols (e.g., OAuth, XACML) for authorization to ensure interoperability between different systems and services within the Association.
-- Integration Support: Facilitates integration with other components such as Association Registries, identity providers, and data services.
+- Integration Support: Facilitates integration with other components such as Association Registers, Identity Providers, and data services.
 
 ## Main API Call
 

@@ -20,11 +20,11 @@ Extending an HTTP Data Service Provider API to make it BDI compatible depends on
 
 ### Using OID Connect
 
-The service needs to be able to validate bearer tokens obtained from an OpenID Provider; signed JWT tokens, from a trusted issuer (determined within the association), signature checked against issuer JWKS, having the right audience (the service itself), and valid (not expired, etc.).  Next, the service needs to query the Association Registry using the `/party` call to look up the client, and verify if the client party is still compliant.
+The service needs to be able to validate bearer tokens obtained from an OpenID Provider; signed JWT tokens, from a trusted issuer (determined within the association), signature checked against issuer JWKS, having the right audience (the service itself), and valid (not expired, etc.).  Next, the service needs to query the Association Register using the `/party` call to look up the client, and verify if the client party is still compliant.
 
 ### Using certificates
 
-At minimum you will need to provide the `/connect/token` endpoint to provide access tokens for use in further API calls. The `/connect/token` endpoint will first check whether the client assertion in the request is valid and addressed to the server. You will obtain a token from the Association Registry, and then use it to perform a `/party` call there to look up information on the client based on the client ID included in the client assertion. If the party information shows that the client is compliant, then you can return a token to the client.
+At minimum you will need to provide the `/connect/token` endpoint to provide access tokens for use in further API calls. The `/connect/token` endpoint will first check whether the client assertion in the request is valid and addressed to the server. You will obtain a token from the Association Register, and then use it to perform a `/party` call there to look up information on the client based on the client ID included in the client assertion. If the party information shows that the client is compliant, then you can return a token to the client.
 
 ### Delegation evidence
 
