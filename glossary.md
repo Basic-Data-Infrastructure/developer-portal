@@ -17,7 +17,7 @@ Register of onboarded Members, and Preferred Business Partners of a particular B
 
 ## Authorization Register
 
-Holds authorization policies for one or more data owners on access to data.  Also known as **AR-DM, Authorization Register Data Management**.
+Holds authorization policies for one or more Data Owners on access to data.  Also known as **AR-DM, Authorization Register Data Management**.
 
 
 ## BDI Association
@@ -98,7 +98,7 @@ An EORI number (Economic Operators Registration and Identification number) is a 
 
 ## Event Pub/Sub Service
 
-Accepts subscription to the data owner's Event Pub/Sub Service. Publishes events to subscribers of topics. Holds proof of the (standard) roles the legal entity assumes.
+Accepts subscription to the Data Owner's Event Pub/Sub Service. Publishes events to subscribers of topics. Holds proof of the (standard) roles the legal entity assumes.
 
 
 ## Member
@@ -126,9 +126,9 @@ An outsiders, those who have agreed to the specific terms and conditions of the 
 Holds proof of the professional (verifiable) credentials of natural persons in relation to them acting as a representative of a legal entity.
 
 
-## Register of the data owner
+## Register of the Data Owner
 
-Controls discovery and endpoints.   Requests subscription to data owner’s Event Pub/Sub Service, receives and evaluates events.
+Controls discovery and endpoints.   Requests subscription to Data Owner’s Event Pub/Sub Service, receives and evaluates events.
 
 
 ## Representation Register

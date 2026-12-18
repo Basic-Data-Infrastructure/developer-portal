@@ -6,7 +6,7 @@ order: 3
 
 The [Authorization Register](https://bdi.gitbook.io/public/reference-architecture/trust-kit/authorisation-oauth-2.0-ar-dm-+-xacml-policies) is defined as a building block of the BDI Architecture Trust Kit.
 
-Within a Data Space, the Authorization Register manages and enforces access control policies. Its core functions revolve around ensuring that data access is granted based on predefined rules and that only authorized participants can access specific data or services.
+Within an Association, the Authorization Register manages and enforces access control policies. Its core functions revolve around ensuring that data access is granted based on predefined rules and that only authorized participants can access specific data or services.
 
 The Basic Data Infrastructure separates the roles of Data Service Provider and Authorization Register, but it's possible to implement a service-specific Authorization Register or to integrate the authorization mechanisms in the service (especially when adding BDI functionality to existing services).
 
@@ -15,7 +15,7 @@ The Basic Data Infrastructure separates the roles of Data Service Provider and A
 ### Access Control Policy Management:
 
 - Policy Definition: Allows administrators to define access control policies that specify who can access what data and under what conditions.
-- Policy Storage: Securely stores these policies to ensure they are enforced consistently across the Data Space.
+- Policy Storage: Securely stores these policies to ensure they are enforced consistently across the Association.
 
 ### Authorization Decision Making:
 
@@ -24,13 +24,13 @@ The Basic Data Infrastructure separates the roles of Data Service Provider and A
 
 ### Delegation of Rights:
 
-- Delegation Support: Allows data owners to delegate access rights to other participants. This delegation can be temporary or conditional, based on specific criteria.
+- Delegation Support: Allows Data Owners to delegate access rights to other participants. This delegation can be temporary or conditional, based on specific criteria.
 - Chaining of Permissions: Supports the chaining of permissions where rights can be delegated through multiple levels of participants.
 
 ### Interoperability and Standards:
 
-- Standard Protocols: Uses standard protocols (e.g., OAuth, XACML) for authorization to ensure interoperability between different systems and services within the Data Space.
-- Integration Support: Facilitates integration with other components such as Association Registries, identity providers, and data services.
+- Standard Protocols: Uses standard protocols (e.g., OAuth, XACML) for authorization to ensure interoperability between different systems and services within the Association.
+- Integration Support: Facilitates integration with other components such as Association Registers, Identity Providers, and data services.
 
 ## Main API Call
 
