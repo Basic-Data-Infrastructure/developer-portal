@@ -18,6 +18,10 @@ An [Apache Pulsar](https://pulsar.apache.org/) authorization plugin for use with
 
 ## Third party components
 
+### [Keycloak](https://www.keycloak.org/)
+
+Keycloak is an open-source identity and access management solution that can serve as an OpenID Connect Identity Provider in a BDI architecture. It supports the OIDC client credentials grant.
+
 ### [Poort8 Dataspace Noodle Bar](https://github.com/POORT8/Poort8.Dataspace.NoodleBar)
 
 The Noodle Bar project falls under the Basic Data Infrastructure (BDI) umbrella, pending its ongoing development.
@@ -56,4 +60,3 @@ A simple implementation of an iSHARE satellite trust anchor / BDI Association Re
 The FIWARE iSHARE Satellite is based on Python Flask using Gunicorn and runs completely stateless. It is configured with a static configuration file.
 
 _This implementation of the iSHARE Satellite is only meant for testing and demonstration purposes. It is not possible to change participants or trusted CAs in a running instance. It is not recommended to be used in production environments._
-

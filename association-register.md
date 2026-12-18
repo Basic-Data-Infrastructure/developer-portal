@@ -8,11 +8,9 @@ The [Association Register](https://bdi.gitbook.io/bdi-public-documentation/readm
 
 The Association Register, unlike the Authorization Register, is a register run by a central authority in a Data Space. It maintains the set of trusted participants. For each participant, it stores their current compliance status, the time frame during which that status applies, trust level, role, their endpoints, and a list of Authorization Registers that manage access to the participants. It also contains additional information, including legal details such as agreements.
 
-To interact with an Association Register, clients first need to obtain a token by sending a message containing their ID, among other details, and signing it with their private key. This message is called a Client Assertion. The Association Register will use the supplied ID to look up the client's public key. With the public key, it will verify the signature. If the signature is valid and the client's current compliance status is good, the register will generate a token, store it internally along with an expiration date, and send it to the client.
+To interact with an Association Register, clients needs a *Bearer Token* for authentication.  This is either a OID token or, for the certificate-based approach, a [Client Assertion](glossary.md#client-assertion). If the token is valid and the client's current compliance status is good, access is granted.
 
-With this token, clients may use the API of the Association Register. Using the [single party API-call](https://dev.ishare.eu/ishare-satellite-role/single-party), clients may access data of a specific party, specified by their [EORI number](glossary.md#eori-number).
-
-Data Service providers will use this call to authenticate requests from Data Consumers and can use the party info to evaluate the compliance status of the consumer.
+Using the [single party API-call](https://dev.ishare.eu/ishare-satellite-role/single-party), clients may access data of a specific party, specified by their [EORI number](glossary.md#eori-number).  Data Service providers will use this call to authenticate requests from Data Consumers and can use the party info to evaluate the compliance status of the consumer.
 
 Note that Data Consumers do not need to interact with the Association Register directly, though they need to make sure their record is up-to-date with the Association.
 

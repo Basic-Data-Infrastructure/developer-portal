@@ -1,8 +1,10 @@
 ---
-title: Cookbook Recipes
+title: Cookbook
 category: A. Cookbook
 order: 1
 ---
+
+> **Note:** the examples provided in this cookbook are for the certificate-based approach and require certificates to sign tokens.
 
 ## Preparation
 
