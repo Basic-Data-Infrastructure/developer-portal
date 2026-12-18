@@ -12,7 +12,7 @@ When designing a new API in the Logistics sector, we recommend using existing st
 
 [EPCIS](https://www.gs1.org/standards/epcis) is a data-sharing standard for enabling visibility, within organizations as well as across an entire supply chain of trading partners and other stakeholders. It helps provide the "what, when, where, why and how" of products and other assets, enabling the capture and sharing of interoperable information about status, location, movement, and chain of custody.
 
-More information can be found in the [Developing Semantics for Supply Chain, Transport and Logistics](https://bdinetwork.org/wp-content/uploads/2024/01/2024-BDI-Developing-Semantics-for-Supply-Chain-Transport-Logistics.pdf) white paper.
+More information can be found in the [Developing Semantics for Supply Chain, Transport and Logistics](https://content.bdinetwork.org/wp-content/uploads/sites/2/2024/11/2024-BDI-Developing-Semantics-for-Supply-Chain-Transport-Logistics.pdf) white paper.
 
 ## BDI Enabling
 
