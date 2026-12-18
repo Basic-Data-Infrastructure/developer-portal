@@ -26,7 +26,7 @@ Keycloak is an open-source identity and access management solution that can serv
 
 The Noodle Bar project falls under the Basic Data Infrastructure (BDI) umbrella, pending its ongoing development.
 
-Noodle Bar facilitates setting up dataspaces that follow certain principles, serving as an initial platform for data providers, apps, and data consumers.
+Noodle Bar facilitates setting up associations that follow certain principles, serving as an initial platform for data providers, apps, and data consumers.
 
 **Roles**
 
@@ -51,7 +51,7 @@ _The Authorization Register code that is in this repository is not a 'production
 
 This is the iSHARE equivalent of a BDI Association Register.
 
-The iSHARE Satellite is an application that safeguards trust in a dataspace. It functions as a register of participants. Participants can call the Satellite API to verify each other. When you verify that a participant is registered in the Satellite, you know that this participant has signed which agreements and the participant is indeed a part of a dataspace, also on a "legal level".
+The iSHARE Satellite is an application that safeguards trust in an association. It functions as a register of participants. Participants can call the Satellite API to verify each other. When you verify that a participant is registered in the Satellite, you know that this participant has signed which agreements and the participant is indeed a part of an association, also on a "legal level".
 
 ### [FIWARE iSHARE Satellite](https://github.com/FIWARE/ishare-satellite)
 

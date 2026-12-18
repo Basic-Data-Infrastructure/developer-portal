@@ -6,7 +6,7 @@ order: 2
 
 The [Association Register](https://bdi.gitbook.io/bdi-public-documentation/readme/trust-kit/association-register-1) is defined as a building block of the BDI Architecture Trust KIT.
 
-The Association Register, unlike the Authorization Register, is a register run by a central authority in a Data Space. It maintains the set of trusted participants. For each participant, it stores their current compliance status, the time frame during which that status applies, trust level, role, their endpoints, and a list of Authorization Registers that manage access to the participants. It also contains additional information, including legal details such as agreements.
+The Association Register, unlike the Authorization Register, is a register run by a central authority in an Association. It maintains the set of trusted participants. For each participant, it stores their current compliance status, the time frame during which that status applies, trust level, role, their endpoints, and a list of Authorization Registers that manage access to the participants. It also contains additional information, including legal details such as agreements.
 
 To interact with an Association Register, clients needs a *Bearer Token* for authentication.  This is either a OID token or, for the certificate-based approach, a [Client Assertion](glossary.md#client-assertion). If the token is valid and the client's current compliance status is good, access is granted.
 

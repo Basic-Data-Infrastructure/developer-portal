@@ -6,7 +6,7 @@ order: 2
 
 To get started with BDI, there are a few things you need to acquire or install.
 
-First, whether you are developing a Data Consumer or a Data Service Provider, you will need to be registered by an Association Register in the Data Space where you want to work. You will need an EORI number and credentials, including a private key and a certificate (signed by a CA from the trusted list). You will also need to know the endpoint of the Association Register. If you are building a Data Consumer, you will also need to know the EORI numbers and endpoints of all Service Providers you plan to use.
+First, whether you are developing a Data Consumer or a Data Service Provider, you will need to be registered by an Association Register in the Association where you want to work. You will need an EORI number and credentials, including a private key and a certificate (signed by a CA from the trusted list). You will also need to know the endpoint of the Association Register. If you are building a Data Consumer, you will also need to know the EORI numbers and endpoints of all Service Providers you plan to use.
 
 We have provided cookbook recipes for several common scenarios. These are written in JavaScript. You can find links to them in the sidebar on the left.
 

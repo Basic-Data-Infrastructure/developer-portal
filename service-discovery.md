@@ -33,4 +33,4 @@ BDI provides a framework for discovery based on specifications in the iSHARE Tru
 
 ### Discovery of the Authorization Registry of a Data Owner
 
-To discover the Authorization Register that is chosen by the Data Owner (optionally for a specific Data Space or Service), the party details can be retrieved using the [/parties endpoint](https://dev.ishare.eu/ishare-satellite-role/parties) or the ["Single Party" endpoint](https://dev.ishare.eu/ishare-satellite-role/single-party). The information is available in the `auth_registries` attribute.
+To discover the Authorization Register that is chosen by the Data Owner (optionally for a specific Association or Service), the party details can be retrieved using the [/parties endpoint](https://dev.ishare.eu/ishare-satellite-role/parties) or the ["Single Party" endpoint](https://dev.ishare.eu/ishare-satellite-role/single-party). The information is available in the `auth_registries` attribute.
