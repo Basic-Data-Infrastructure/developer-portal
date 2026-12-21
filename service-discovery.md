@@ -29,8 +29,8 @@ BDI provides a framework for discovery based on specifications in the iSHARE Tru
 
 - Associations. Associations (called Data Spaces in iSHARE) are (if they choose to) discoverable through the [/dataspaces endpoint](https://dev.ishare.eu/ishare-satellite-role/dataspaces) of any Association Register (in iSHARE: iSHARE Satellite).
 - Members of an Association (called Participants of a Data Space in iSHARE). Participants of an association (data space in iSHARE) are (if they choose to) discoverable through the [/parties endpoint](https://dev.ishare.eu/ishare-satellite-role/parties) of any Association Register (in iSHARE: iSHARE Satellite).
-- (Data) Services. All Data Service Providers must provide a [/capabilities endpoint](https://dev.ishare.eu/authorisation-registry-role/capabilities). This endpoint provides information on the available BDI-supported service offerings.
+- (Data) Services. All Data Service Providers must provide a [/capabilities endpoint](https://dev.ishare.eu/all-roles-common-endpoints/capabilities). This endpoint provides information on the available BDI-supported service offerings.
 
-### Discovery of the Authorization Registry of a Data Owner
+### Discovery of the Authorization Register of a Data Owner
 
-To discover the Authorization Register that is chosen by the Data Owner (optionally for a specific Data Space or Service), the party details can be retrieved using the [/parties endpoint](https://dev.ishare.eu/ishare-satellite-role/parties) or the ["Single Party" endpoint](https://dev.ishare.eu/ishare-satellite-role/single-party). The information is available in the `auth_registries` attribute.
+To discover the Authorization Register that is chosen by the Data Owner (optionally for a specific Association or Service), the party details can be retrieved using the [/parties endpoint](https://dev.ishare.eu/ishare-satellite-role/parties) or the ["Single Party" endpoint](https://dev.ishare.eu/ishare-satellite-role/single-party). The information is available in the `auth_registries` attribute.
